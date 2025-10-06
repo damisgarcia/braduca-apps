@@ -1,0 +1,13 @@
+{
+  "appId": "br.com.braduca",
+  "appName": "Capacitor Braduca",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  },
+  "server": {
+    "userAgent": "CapacitorBraduca/1.0.0"
+  }
+}
