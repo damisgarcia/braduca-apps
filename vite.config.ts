@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   root: "./src",
+  envDir: "../", // Especifica onde estão os arquivos .env
   plugins: [vue(), tailwindcss()],
   build: {
     outDir: "../dist",
